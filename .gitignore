@@ -1,0 +1,43 @@
+# ==========================================
+# GEVOELIGE OMGEVINGSBESTANDEN & SECRETS
+# ==========================================
+# Negeer echte omgevingsbestanden waarin wachtwoorden en DB-creds staan
+.env
+.env.*
+.env.local
+
+# Neem het voorbeeld/template bestand wél op in Git
+!.env.example
+
+# ==========================================
+# UPLOADS & GEGENEREERDE BESTANDEN
+# ==========================================
+# Negeer alle klantbestanden, facturen, scans en uploads in /documents
+/documents/*
+
+# Behoud eventueel een lege index.html in /documents zodat Git de mapstructuur kent
+!/documents/index.html
+
+# Negeer tijdelijke bestanden, logs en opgeslagen dumps
+/documents/temp/*
+/documents/admin/temp/*
+*.log
+*.sql
+*.gz
+
+# ==========================================
+# BESTURINGSSYSTEEM & IDE 
+# ==========================================
+# macOS & Windows
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# VS Code / JetBrains Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
